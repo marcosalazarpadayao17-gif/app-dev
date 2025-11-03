@@ -1,2 +1,4 @@
-# app-dev
- My first repository
+#Movies ni mang toto
+- **BRICK**
+- **THE GRAY MAN**
+- 365 DAYS**
